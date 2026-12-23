@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Only the tags that are identical on every language page live here.
+         The rest is rendered per route by src/components/Seo.jsx, which also
+         sets `lang`. The './' paths are rewritten to '../' for pages one
+         directory down by the onPageRendered hook in vite.config.js. -->
+    <meta name="theme-color" content="#FAFAF9" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <!-- Self-hosted; see src/index.css. -->
+    <link rel="preload" as="font" type="font/woff2" href="./fonts/inter-latin-wght-normal.woff2" crossorigin />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
