@@ -35,6 +35,6 @@ npm run preview    # serves dist/ at http://localhost:4173
 | Colours and fonts | `tailwind.config.js`, `src/index.css` |
 | Section order | `src/App.jsx` |
 | Photos | `public/images/` |
-| Icons and link preview | `public/favicon.svg`, then `scripts/build-icons.py` |
+| Icons and link preview | `public/favicon.svg`, then run `scripts/build-icons.py` |
 
 See `CLAUDE.md` for how the languages, launch and deployment work.
