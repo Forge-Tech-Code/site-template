@@ -24,6 +24,8 @@ npm test           # needs Chromium once: npx playwright install chromium
 npm run preview    # serves dist/ at http://localhost:4173
 ```
 
+`main` takes changes only through a pull request. GitHub runs `Build and test` on it first.
+
 ## Where to change things
 
 | To change | Edit |
